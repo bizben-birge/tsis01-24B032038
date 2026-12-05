@@ -1,0 +1,42 @@
+%% Component / class diagram of the static website
+classDiagram
+  class HTMLPages {
+    index.html
+    education.html
+    activities.html
+    contact.html
+    404.html
+    data-i18n keys
+    data-section blocks
+  }
+  class I18n {
+    +translations: kk, ru, en
+    +meta titles and descriptions
+    +form error messages
+  }
+  class App {
+    +getLang() string
+    +setLang(code)
+    +applyTranslations(code)
+    +initMenu()
+    +initForm()
+  }
+  class ContactForm {
+    +validate() bool
+    +showError(field, key)
+    +openMailto()
+  }
+  class Styles {
+    style.css
+    mobile first
+    CSS variables
+  }
+  class LocalStorage {
+    lang
+  }
+  HTMLPages --> App : loads script
+  HTMLPages --> Styles : link
+  App --> I18n : reads texts
+  App --> LocalStorage : saves language
+  App --> ContactForm : contact page only
+  ContactForm --> I18n : error texts

@@ -1,0 +1,18 @@
+%% Sitemap of the personal website
+flowchart TD
+  Home["index.html<br/>Home: intro, plans"]
+  Edu["education.html<br/>Education, subjects"]
+  Act["activities.html<br/>Activities, projects"]
+  Con["contact.html<br/>Contact, privacy"]
+  NF["404.html<br/>Page not found"]
+  Home --- Edu
+  Home --- Act
+  Home --- Con
+  Edu --- Act
+  Act --- Con
+  NF -->|link back| Home
+  Lang(["Language buttons KK / RU / EN<br/>on every page"]) -.-> Home
+  Lang -.-> Edu
+  Lang -.-> Act
+  Lang -.-> Con
+  Lang -.-> NF

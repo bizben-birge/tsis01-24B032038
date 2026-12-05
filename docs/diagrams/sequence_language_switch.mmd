@@ -1,0 +1,24 @@
+%% Sequence diagram: visitor switches language and opens another page
+sequenceDiagram
+  actor V as Visitor
+  participant B as Browser (page)
+  participant A as app.js
+  participant D as i18n.js (dictionary)
+  participant S as localStorage
+  V->>B: Opens education.html
+  B->>A: DOMContentLoaded
+  A->>S: getItem("lang")
+  S-->>A: null (first visit)
+  A->>A: use default "en"
+  A->>D: translations["en"]
+  A->>B: fill data-i18n texts, title, meta, html lang="en"
+  V->>B: Clicks KK button (data-testid="lang-kk")
+  B->>A: click event
+  A->>D: translations["kk"]
+  A->>B: replace texts, html lang="kk", mark KK button active
+  A->>S: setItem("lang", "kk")
+  V->>B: Clicks "Contact" in the menu
+  B->>A: contact.html loads
+  A->>S: getItem("lang")
+  S-->>A: "kk"
+  A->>B: page shown in Kazakh
