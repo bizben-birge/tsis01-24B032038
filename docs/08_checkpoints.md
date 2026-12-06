@@ -6,7 +6,7 @@ The course plan has five teacher supervision checkpoints. For this TSIS there we
 
 - Teacher checkpoint: did not happen.
 - Self-check (6 Dec, night): scope, public/private content, 8 user stories, 10 acceptance criteria and the backlog were written before any code (commits "Add requirements baseline..." and "Add content inventory..." come before the first Bolt version).
-- What changed after the self-check: I removed my Student ID from the site content (it stays only in repository files for grading) and decided not to add a login.
+- What changed after the self-check: I decided not to show my Student ID as text on the site and not to add a login.
 
 ## 02 Design
 

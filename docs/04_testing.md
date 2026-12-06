@@ -13,7 +13,7 @@ All results below are real. Test cases with results are in `tests.csv` (20 tests
 | AC-05 subject descriptions | T-05 | pass (failed on Bolt v1, fixed) |
 | AC-06 activities content | T-06 | pass (false claim removed) |
 | AC-07 project links | T-07 | pass |
-| AC-08 contact without private data | T-09 | pass |
+| AC-08 contact without private data | T-09, T-20 | pass |
 | AC-09 375 px and menu | T-10, T-11 | pass |
 | AC-10 form errors in current language | T-08 | pass |
 
@@ -46,8 +46,8 @@ python tools/browser_check.py http://localhost:8765/ shots
 | Accessibility | alt, labels, focus visible, heading order, skip link, Escape on menu, aria on errors (T-11, review R-03, R-04, R-08, R-09) | pass after fixes |
 | Browser compatibility | Chrome (Windows), Chromium (Playwright, Linux), Android-emulated Chrome 375 px, Safari on a real iPhone 11 (T-19) | pass |
 | Deployment | hosted pages 200, HTTPS, 404, headers (T-12, T-15 to T-17) | pass |
-| Error handling | deep wrong URL shows 404 page; form does not submit with empty fields; "If nothing opens, write to ..." note | pass |
-| Performance | 13 files, 51 KB total, no external requests (T-18) | pass |
+| Error handling | deep wrong URL shows 404 page; form does not submit with empty fields; "If nothing opens or the wrong app opens, copy the address ..." note and copy button (after DF-09) | pass |
+| Performance | 10 files, about 52 KB total, no external requests (T-18) | pass |
 
 ## Security checks
 

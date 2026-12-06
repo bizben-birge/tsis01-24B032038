@@ -2,7 +2,7 @@
 
 ## From first prompt to launch
 
-I started late at night on 6 December and did not write code first. I asked the AI to plan the work, but the most useful part of that exchange was the questions it asked me. My answers about my school, major, robotics and plans became the only source of facts for the site. Then I wrote the requirements with IDs, the privacy table and the design, and only after that I wrote one long prompt for Bolt. It had the file map, the grader markers, the design direction and the list of true facts.
+I started late on 6 December and wrote no code first. I asked the AI to plan the work, but the most useful part of that exchange was the questions it asked me. My answers about my school, major, robotics and plans, plus my course list, became the source of facts for the site. Then I wrote the requirements with IDs, the privacy table and the design, and only after that I wrote one long prompt for Bolt. It had the file map, the grader markers, the design direction and the list of true facts.
 
 Bolt made a working site in a few minutes. It looked finished, and that was the dangerous part. When I read every text in three languages, I found a sentence that I never said ("I build small web and game projects in my free time"), my surname written in two different ways in Kazakh, two grammar mistakes and two subjects without descriptions. My static checker said 7 of 7 checks passed, so automatic checks alone would not show these problems. I sent Bolt a list of exact defects with the correct Kazakh and Russian sentences, and then a second prompt for refactoring and hosting files.
 

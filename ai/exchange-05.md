@@ -56,7 +56,7 @@ Nothing else was touched; the look and all texts are unchanged.
 ## Problems found
 
 - My own test tool (tools/check_site.py) then reported 12 "broken links" in 404.html, because it resolved "/css/style.css" from the page folder, not from the site root. This was a bug in the checker, not in the site. I fixed the checker.
-- Bolt's HTTPS rule uses only %{HTTPS}. On hosting behind a proxy this can loop or never match. I checked this during deployment and the AI review (see docs/05_ai_review.md, R-02).
+- Bolt's HTTPS rule uses only %{HTTPS}. On hosting behind a proxy this can loop or never match. I checked this during deployment and the AI review (see docs/05_ai_review.md, R-05).
 
 ## Changes made
 

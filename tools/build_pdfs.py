@@ -16,7 +16,8 @@ h1.first { page-break-before: avoid; }
 h2 { font-size: 13pt; color: #0f6b62; margin-top: 16px; }
 h3 { font-size: 11pt; }
 table { border-collapse: collapse; width: 100%; margin: 6px 0 10px; font-size: 8.6pt; }
-th, td { border: 1px solid #999; padding: 3px 5px; vertical-align: top; text-align: left; word-break: break-word; }
+th, td { border: 1px solid #999; padding: 3px 5px; vertical-align: top; text-align: left; overflow-wrap: break-word; }
+td.short, th.short { white-space: nowrap; }
 th { background: #e8f1ef; }
 tr { page-break-inside: avoid; }
 code { font-family: 'DejaVu Sans Mono', monospace; font-size: 8.8pt; background: #f3f3f3; }
@@ -29,15 +30,19 @@ figcaption { font-size: 9pt; color: #333; }
 .meta { color: #444; font-size: 9pt; }
 """
 
+def nowrap_short(h):
+    # keep short cells (IDs, codes, "pass") on one line so long columns do not squeeze them
+    return re.sub(r"<(td|th)>([^<]{1,11})</\1>", r'<\1 class="short">\2</\1>', h)
+
 def md(text):
-    return markdown.markdown(text, extensions=["tables", "fenced_code"])
+    return nowrap_short(markdown.markdown(text, extensions=["tables", "fenced_code"]))
 
 def csv_table(path):
     rows = list(csv.reader(open(path, encoding="utf-8")))
     h = "<table><tr>" + "".join(f"<th>{html.escape(c)}</th>" for c in rows[0]) + "</tr>"
     for r in rows[1:]:
         h += "<tr>" + "".join(f"<td>{html.escape(c)}</td>" for c in r) + "</tr>"
-    return h + "</table>"
+    return nowrap_short(h + "</table>")
 
 def img(path, caption, width="100%"):
     data = base64.b64encode(pathlib.Path(path).read_bytes()).decode()
