@@ -17,4 +17,5 @@ T-15,NFR-02,deployed,"Fetch all 5 pages and check markers on hosted site","lang 
 T-16,NFR-05,deployed,"Open http://dias-sulubekov.infinityfree.io/education.html",Redirect to https with same path,pass,"protocol https:, path /education.html"
 T-17,NFR-05,deployed,"Read response headers of /index.html on hosted site","nosniff, X-Frame-Options DENY, Referrer-Policy, CSP, UTF-8",pass,"all 5 present; assets css/js/svg status 200"
 T-18,NFR-06,deployed,"Load hosted pages","Small size, no external requests",pass,"whole site 51 KB, 13 files, no CDN or font requests"
-T-19,US-06,manual,"Manual test with another person on a real phone (6 tasks)",Visitor can switch language and find content and contact,pending,"see 04_testing.md, Manual test with another person"
+T-19,US-06,manual,"Manual test by a classmate on his own phone (iPhone 11, Safari, 6 Dec 15:09): 6 tasks",Visitor can switch language and find content and contact,pass with 1 defect,"Tasks 1, 2, 4, 5 passed; task 3: Send opened the inDrive app instead of mail (mailto handler on his phone), see DF-09; feedback: label KZ instead of KK"
+T-20,AC-08,automated,"After DF-09 fix: contact.html?lang=kk at 375 px, click Copy email","Address copied, status text in Kazakh, no horizontal scroll",pass,"status Пошта көшірілді.; clipboard d_sulubekov@kbtu.kz; scrollWidth 375 (Playwright); hosted re-check in 06_deployment.md"

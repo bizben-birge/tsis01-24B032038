@@ -1,6 +1,8 @@
 /* All site texts in Kazakh (kk), Russian (ru) and English (en). */
 window.I18N = {
   kk: {
+    "copy.btn": "Поштаны көшіру",
+    "copy.done": "Пошта көшірілді.",
     "nav.label": "Негізгі мәзір",
     "newtab": "(жаңа бетте ашылады)",
     "skip": "Негізгі мазмұнға өту",
@@ -70,7 +72,7 @@ window.I18N = {
     "form.name": "Аты",
     "form.message": "Хабарлама",
     "form.send": "Жіберу",
-    "form.note": "Форма сіздің пошта бағдарламаңызды ашады. Сайттан деректер жіберілмейді. Ештеңе ашылмаса, d_sulubekov@kbtu.kz поштасына жазыңыз.",
+    "form.note": "Форма сіздің пошта бағдарламаңызды ашады. Сайттан деректер жіберілмейді. Ештеңе ашылмаса немесе басқа қолданба ашылса, поштаны көшіріп, d_sulubekov@kbtu.kz мекенжайына жазыңыз.",
     "err.name": "Атыңызды енгізіңіз.",
     "err.message": "Хабарламаны енгізіңіз.",
     "priv.h2": "Құпиялық",
@@ -86,6 +88,8 @@ window.I18N = {
   },
 
   ru: {
+    "copy.btn": "Скопировать почту",
+    "copy.done": "Почта скопирована.",
     "nav.label": "Главное меню",
     "newtab": "(откроется в новой вкладке)",
     "skip": "Перейти к основному содержанию",
@@ -155,7 +159,7 @@ window.I18N = {
     "form.name": "Имя",
     "form.message": "Сообщение",
     "form.send": "Отправить",
-    "form.note": "Форма открывает вашу почтовую программу. С сайта данные не отправляются. Если ничего не открылось, напишите на d_sulubekov@kbtu.kz.",
+    "form.note": "Форма открывает вашу почтовую программу. С сайта данные не отправляются. Если ничего не открылось или открылось другое приложение, скопируйте почту и напишите на d_sulubekov@kbtu.kz.",
     "err.name": "Пожалуйста, введите имя.",
     "err.message": "Пожалуйста, введите сообщение.",
     "priv.h2": "Конфиденциальность",
@@ -171,6 +175,8 @@ window.I18N = {
   },
 
   en: {
+    "copy.btn": "Copy email address",
+    "copy.done": "Email address copied.",
     "nav.label": "Main navigation",
     "newtab": "(opens in a new tab)",
     "skip": "Skip to main content",
@@ -240,7 +246,7 @@ window.I18N = {
     "form.name": "Name",
     "form.message": "Message",
     "form.send": "Send message",
-    "form.note": "The form opens your email application. No data is sent from this website. If nothing opens, write to d_sulubekov@kbtu.kz.",
+    "form.note": "The form opens your email application. No data is sent from this website. If nothing opens or the wrong app opens, copy the address and write to d_sulubekov@kbtu.kz.",
     "err.name": "Please enter your name.",
     "err.message": "Please enter a message.",
     "priv.h2": "Privacy",

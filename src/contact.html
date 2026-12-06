@@ -45,6 +45,8 @@
         <li>
           <h2 class="item-title" data-i18n="cont.email.h3">Study email</h2>
           <p><a href="mailto:d_sulubekov@kbtu.kz">d_sulubekov@kbtu.kz</a></p>
+          <p><button type="button" class="btn btn-small" id="copy-email" data-i18n="copy.btn">Copy email address</button>
+            <span class="copy-status" id="copy-status" role="status" aria-live="polite"></span></p>
         </li>
         <li>
           <h2 class="item-title" data-i18n="cont.gh.h3">GitHub</h2>
@@ -66,7 +68,7 @@
             <p class="error" id="error-message" role="alert" hidden data-i18n="err.message">Please enter a message.</p>
           </div>
           <button type="submit" class="btn" data-i18n="form.send">Send message</button>
-          <p class="note" data-i18n="form.note">The form opens your email application. No data is sent from this website. If nothing opens, write to d_sulubekov@kbtu.kz.</p>
+          <p class="note" data-i18n="form.note">The form opens your email application. No data is sent from this website. If nothing opens or the wrong app opens, copy the address and write to d_sulubekov@kbtu.kz.</p>
         </fieldset>
       </form>
     </section>

@@ -4,17 +4,17 @@
 
 Every text block exists in Kazakh, Russian and English in `src/js/i18n.js`. Source and owner of all texts: me (facts from my own life). The AI tool helped with the first wording and translation. I checked each language myself.
 
-| Block (data-section) | Page | Content | kk | ru | en | Source / owner |
-| --- | --- | --- | --- | --- | --- | --- |
-| intro | Home | Name, 3rd year student of Information Systems at KBTU, short greeting | yes | yes | yes | Me |
-| plans | Home | Master's degree, goal to work at Google as a software engineer | yes | yes | yes | Me |
-| education | Education | KBTU, School of IT and Engineering, Information Systems, since 2024; School No. 40, Boraldai, Almaty region, finished 2024 | yes | yes | yes | Me |
-| subjects | Education | Fall 2026 learning portfolio: 6 subjects with what I did in them | yes | yes | yes | Me (course names from my schedule) |
-| activities | Activities | Hobby: robotics; achievements: school olympiads in robotics and informatics; extracurricular: robotics | yes | yes | yes | Me |
-| projects | Activities | Smart Campus Room Availability Checker (course project), this website, Unity group game | yes | yes | yes | Me; links only to my public GitHub |
-| contact | Contact | Study email d_sulubekov@kbtu.kz, GitHub bizben-birge, message form (mailto) | yes | yes | yes | Me |
-| privacy | Contact | What the site shows, what it stores (only language in the browser), no tracking | yes | yes | yes | Me |
-| navigation, buttons, form errors, titles, meta descriptions | All | UI texts | yes | yes | yes | Me + AI draft |
+| Block (data-section) | Page | Content | Languages | Source / owner |
+| --- | --- | --- | --- | --- |
+| intro | Home | Name, 3rd year student of Information Systems at KBTU, short greeting | kk, ru, en | Me |
+| plans | Home | Master's degree, goal to work at Google as a software engineer | kk, ru, en | Me |
+| education | Education | KBTU, School of IT and Engineering, Information Systems, since 2024; School No. 40, Boraldai, Almaty region, finished 2024 | kk, ru, en | Me |
+| subjects | Education | Fall 2026 learning portfolio: 6 subjects with what I did in them | kk, ru, en | Me (course names from my schedule) |
+| activities | Activities | Hobby: robotics; achievements: school olympiads in robotics and informatics; extracurricular: robotics | kk, ru, en | Me |
+| projects | Activities | Smart Campus Room Availability Checker (course project), this website, Unity group game | kk, ru, en | Me; links only to my public GitHub |
+| contact | Contact | Study email d_sulubekov@kbtu.kz, GitHub bizben-birge, message form (mailto) | kk, ru, en | Me |
+| privacy | Contact | What the site shows, what it stores (only language in the browser), no tracking | kk, ru, en | Me |
+| navigation, buttons, form errors, titles, meta descriptions | All | UI texts | kk, ru, en | Me + AI draft |
 
 Non-text items:
 

@@ -131,5 +131,19 @@
     });
   }
 
+  // Copy the email address (manual test: on one phone mailto opened a taxi app instead of mail)
+  var copyButton = document.getElementById("copy-email");
+  var copyStatus = document.getElementById("copy-status");
+  if (copyButton && copyStatus) {
+    copyButton.addEventListener("click", function () {
+      function done() { copyStatus.textContent = t("copy.done"); }
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(CONTACT_EMAIL).then(done, function () { window.prompt("", CONTACT_EMAIL); });
+      } else {
+        window.prompt("", CONTACT_EMAIL);
+      }
+    });
+  }
+
   applyLang(initialLang());
 })();

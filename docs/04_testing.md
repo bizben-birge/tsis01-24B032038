@@ -1,6 +1,6 @@
 # Testing, security and quality
 
-All results below are real. Test cases with results are in `tests.csv` (19 tests). Every acceptance criterion AC-01 to AC-10 has at least one test.
+All results below are real. Test cases with results are in `tests.csv` (20 tests). Every acceptance criterion AC-01 to AC-10 has at least one test.
 
 ## Traceability (AC to test)
 
@@ -44,7 +44,7 @@ python tools/browser_check.py http://localhost:8765/ shots
 | Forms | empty fields, Kazakh errors, focus, aria-invalid, maxlength (T-08, T-09) | pass |
 | Links | local links and external links (T-07, T-14) | pass |
 | Accessibility | alt, labels, focus visible, heading order, skip link, Escape on menu, aria on errors (T-11, review R-03, R-04, R-08, R-09) | pass after fixes |
-| Browser compatibility | Chrome (Windows), Chromium (Playwright, Linux), Android-emulated Chrome 375 px, friend's real phone (T-19) | pass (see T-19) |
+| Browser compatibility | Chrome (Windows), Chromium (Playwright, Linux), Android-emulated Chrome 375 px, Safari on a real iPhone 11 (T-19) | pass |
 | Deployment | hosted pages 200, HTTPS, 404, headers (T-12, T-15 to T-17) | pass |
 | Error handling | deep wrong URL shows 404 page; form does not submit with empty fields; "If nothing opens, write to ..." note | pass |
 | Performance | 13 files, 51 KB total, no external requests (T-18) | pass |
@@ -70,7 +70,25 @@ python tools/browser_check.py http://localhost:8765/ shots
 | DF-06 | check_site.py | checker reported root-relative links as broken (bug in my tool) | fixed the checker |
 | DF-07 | AI review | form errors not announced, weak focus, 404 marker, headings, .htaccess | review commit, see 05_ai_review.md |
 | DF-08 | check_site.py | empty alt suggested by AI broke the "alt text" rule | short alt "DS monogram" |
+| DF-09 | manual test (classmate) | On his iPhone the mailto link opened the inDrive taxi app, not a mail app, so the message could not be sent | Added a "Copy email address" button with a status message in 3 languages and a clearer note (T-20) |
 
 ## Manual test with another person
 
-(filled in after the test, see below)
+- Who: my classmate Ramazan (he agreed to help; I do not publish his full name).
+- When and where: 6 December 2026, about 15:05 to 15:10, on his own phone, iPhone 11 with Safari, mobile internet, hosted site https://dias-sulubekov.infinityfree.io.
+- How: I sent him six tasks in Russian and he answered in writing; he also sent a screenshot.
+
+| Task | His answer | Result |
+| --- | --- | --- |
+| 1. Press KK, then RU: does all text change? | "Yes, everything works" | pass |
+| 2. Open Education and Contact from the menu: does RU stay? | "Yes, everything is right" | pass |
+| 3. Contact form | He filled in name and message and pressed Send. Safari asked "Open in the app inDrive?" (screenshot) | defect DF-09 |
+| 4. Find where Dias studies and his hobby | "Found it, easy" | pass |
+| 5. Open a GitHub project link | "Yes, it opens" | pass |
+| 6. Anything inconvenient? | "Convenient; only the language button should be KZ, not KK?" | feedback |
+
+What I changed after the test:
+
+- DF-09: the form cannot control which app the phone uses for mailto links. I added a "Copy email address" button (status message in kk, ru, en) and changed the note under the form: "If nothing opens or the wrong app opens, copy the address and write to ...". Tested at 375 px (T-20) and re-uploaded.
+- "KZ instead of KK": I did not change it. KZ is the country code of Kazakhstan; the language code for Kazakh is kk (ISO 639-1), the html lang attribute uses kk, and the grader marker is data-testid="lang-kk". The button already has the accessible name "Қазақша".
+- He did not try the form with empty fields; that case was tested by me on the hosted site (T-08).
