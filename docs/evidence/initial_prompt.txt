@@ -1,0 +1,40 @@
+Build my personal website (university assignment). Use ONLY plain HTML, CSS and vanilla JavaScript. No React, no Tailwind, no npm packages, no build step, no external fonts or CDNs. The files must work when I upload them as they are to static hosting (InfinityFree htdocs). Put everything in a folder named site/.
+
+Files:
+site/index.html (Home: sections intro, plans)
+site/education.html (sections education, subjects)
+site/activities.html (sections activities, projects)
+site/contact.html (sections contact, privacy)
+site/404.html (page not found, link to home)
+site/css/style.css (mobile first, CSS variables)
+site/js/i18n.js (ALL texts in kk, ru, en in one object)
+site/js/app.js (language switch, mobile menu, contact form)
+site/img/monogram.svg (simple "DS" monogram, no photos)
+
+Languages: Kazakh (kk), Russian (ru), English (en). Every visible text, nav label, button, form label, form error, page <title> and meta description must exist in all 3 languages in i18n.js. HTML elements use data-i18n="key". Default language en (English text also written in the HTML).
+Language switching:
+- 3 buttons on EVERY page in the header, outside the mobile menu: <button data-testid="lang-kk">KK</button>, data-testid="lang-ru" (RU), data-testid="lang-en" (EN). Use aria-pressed for the active one.
+- On click: replace texts, set <html lang> to kk / ru / en, update title and meta description, save to localStorage key "lang".
+- On page load read ?lang= first, then localStorage, then en. So the language stays when I open another page.
+Markup rules (an automated grader checks them):
+- Each content block is <section data-section="NAME"> with NAME = intro, education, subjects, activities, projects, plans, contact, privacy.
+- Mobile menu button has data-testid="menu" and aria-expanded.
+- <meta charset="utf-8">, viewport meta, meaningful title on every page.
+- Every image has alt text. No horizontal scrolling at 375 px width.
+- Semantic HTML: header, nav, main, footer, one h1 per page, skip link, visible keyboard focus, aria-current on the active nav link, good contrast.
+
+Design: clean and calm, like a simple academic personal site (inspired by karpathy.ai and mihaileric.com: restrained, lots of white space, clear links). Light background, one accent color (deep teal), cards for sections, two columns on desktop, one column on mobile. Small CSS fade-in animation that respects prefers-reduced-motion.
+
+Content (true facts only, do not add anything else, do not invent awards, numbers, skills or quotes):
+- Name: Dias Sulubekov. 3rd year student of Information Systems at Kazakh-British Technical University (KBTU), School of Information Technology and Engineering, Almaty, since 2024.
+- Previous school: Secondary School No. 40, Boraldai, Almaty region. Graduated in 2024.
+- Subjects, fall 2026 learning portfolio (short honest descriptions): Software Engineering (AI-driven practices: requirements, Git, issues, code review, tests); Basics of Information Systems (weekly labs on information systems for a business case); Cyber Security Fundamentals (Cisco NetAcad labs on a Linux virtual machine); Unity Game Engine (3D game development, group project); Computer Architecture; Differential Equations.
+- Hobby: robotics. Extracurricular: robotics, building and programming robots. Achievements: took part in school olympiads in robotics and informatics (do not write places or medals).
+- Projects: Smart Campus Room Availability Checker (course project, React + TypeScript, automated tests, link https://github.com/bizben-birge/ai-driven-software-engineering); this personal website (link https://github.com/bizben-birge/tsis01-24B032038); Unity 3D delivery parkour game (group course project, I worked on levels, obstacles and settings, no link).
+- Plans: master's degree after my bachelor's; career goal: software engineer at Google.
+- Contact: study email d_sulubekov@kbtu.kz (mailto link), GitHub https://github.com/bizben-birge. Contact form with name and message fields: validate empty fields and show errors in the current language, then open a mailto: link to my email with the message. No server, no PHP.
+- Privacy section: the site shows only study information; no phone, address, grades or photos; it stores only the chosen language in localStorage; no cookies, no tracking.
+Do NOT show my phone, address, student ID, grades or any placeholder like "Lorem ipsum" or "+7 ...".
+External links open in a new tab with rel="noopener noreferrer".
+
+For the preview, add a minimal package.json that serves site/ with a static server, but the site itself must not depend on it.

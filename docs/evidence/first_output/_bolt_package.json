@@ -1,0 +1,8 @@
+{
+  "name": "dias-sulubekov-site",
+  "private": true,
+  "description": "Preview only. The site in site/ is plain HTML/CSS/JS and works without this file: upload the contents of site/ to your hosting.",
+  "scripts": {
+    "start": "npx --yes serve site"
+  }
+}
