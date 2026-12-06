@@ -14,20 +14,20 @@
   <header class="site-header">
     <div class="header-inner">
       <a class="brand" href="index.html">
-        <img src="img/monogram.svg" width="36" height="36" alt="DS monogram of Dias Sulubekov">
+        <img src="img/monogram.svg" width="36" height="36" alt="DS monogram">
         <span data-i18n="intro.h1">Dias Sulubekov</span>
       </a>
 
       <div class="header-actions">
         <div class="lang-switch" role="group" aria-label="Site language" data-i18n-attr="aria-label" data-i18n="lang.group">
-          <button type="button" data-lang="kk" data-testid="lang-kk" aria-pressed="false">KK</button>
-          <button type="button" data-lang="ru" data-testid="lang-ru" aria-pressed="false">RU</button>
-          <button type="button" data-lang="en" data-testid="lang-en" aria-pressed="true">EN</button>
+          <button type="button" data-lang="kk" data-testid="lang-kk" lang="kk" aria-label="Қазақша" aria-pressed="false">KK</button>
+          <button type="button" data-lang="ru" data-testid="lang-ru" lang="ru" aria-label="Русский" aria-pressed="false">RU</button>
+          <button type="button" data-lang="en" data-testid="lang-en" lang="en" aria-label="English" aria-pressed="true">EN</button>
         </div>
         <button type="button" class="menu-btn" data-testid="menu" aria-expanded="false" aria-controls="site-nav" data-i18n="nav.menu">Menu</button>
       </div>
 
-      <nav class="site-nav" id="site-nav" aria-label="Main navigation">
+      <nav class="site-nav" id="site-nav" aria-label="Main navigation" data-i18n-attr="aria-label" data-i18n="nav.label">
         <ul>
           <li><a href="index.html" data-i18n="nav.home">Home</a></li>
           <li><a href="education.html" data-i18n="nav.education">Education</a></li>
@@ -40,15 +40,15 @@
 
   <main id="main" class="layout">
     <section class="card" data-section="contact">
-      <h1 class="page-title" data-i18n="cont.h2">Contact</h1>
+      <h1 class="page-title" data-i18n="cont.h1">Contact</h1>
       <ul class="plain-list">
         <li>
-          <h3 data-i18n="cont.email.h3">Study email</h3>
+          <h2 class="item-title" data-i18n="cont.email.h3">Study email</h2>
           <p><a href="mailto:d_sulubekov@kbtu.kz">d_sulubekov@kbtu.kz</a></p>
         </li>
         <li>
-          <h3 data-i18n="cont.gh.h3">GitHub</h3>
-          <p><a href="https://github.com/bizben-birge" target="_blank" rel="noopener noreferrer" data-i18n="cont.gh.link">My GitHub profile</a></p>
+          <h2 class="item-title" data-i18n="cont.gh.h3">GitHub</h2>
+          <p><a href="https://github.com/bizben-birge" target="_blank" rel="noopener noreferrer" data-i18n="cont.gh.link">My GitHub profile <span class="visually-hidden" data-i18n="newtab">(opens in a new tab)</span></a></p>
         </li>
       </ul>
 
@@ -57,16 +57,16 @@
           <legend data-i18n="form.legend">Send me a message</legend>
           <div class="form-row">
             <label for="field-name" data-i18n="form.name">Name</label>
-            <input type="text" id="field-name" name="name" autocomplete="name">
-            <p class="error" id="error-name" hidden data-i18n="err.name">Please enter your name.</p>
+            <input type="text" id="field-name" name="name" autocomplete="name" maxlength="100" aria-describedby="error-name">
+            <p class="error" id="error-name" role="alert" hidden data-i18n="err.name">Please enter your name.</p>
           </div>
           <div class="form-row">
             <label for="field-message" data-i18n="form.message">Message</label>
-            <textarea id="field-message" name="message" rows="5"></textarea>
-            <p class="error" id="error-message" hidden data-i18n="err.message">Please enter a message.</p>
+            <textarea id="field-message" name="message" rows="5" maxlength="1500" aria-describedby="error-message"></textarea>
+            <p class="error" id="error-message" role="alert" hidden data-i18n="err.message">Please enter a message.</p>
           </div>
           <button type="submit" class="btn" data-i18n="form.send">Send message</button>
-          <p class="note" data-i18n="form.note">The form opens your email application. No data is sent from this website.</p>
+          <p class="note" data-i18n="form.note">The form opens your email application. No data is sent from this website. If nothing opens, write to d_sulubekov@kbtu.kz.</p>
         </fieldset>
       </form>
     </section>
@@ -82,7 +82,7 @@
   </main>
 
   <footer class="site-footer">
-    <p>© 2026 Dias Sulubekov — <a href="contact.html" data-i18n="nav.contact">Contact</a></p>
+    <p>© 2026 <span data-i18n="intro.h1">Dias Sulubekov</span> — <a href="contact.html" data-i18n="nav.contact">Contact</a></p>
   </footer>
 
   <script src="js/i18n.js"></script>

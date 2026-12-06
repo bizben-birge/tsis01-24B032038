@@ -1,6 +1,8 @@
 /* All site texts in Kazakh (kk), Russian (ru) and English (en). */
 window.I18N = {
   kk: {
+    "nav.label": "Негізгі мәзір",
+    "newtab": "(жаңа бетте ашылады)",
     "skip": "Негізгі мазмұнға өту",
     "lang.group": "Сайт тілі",
     "nav.menu": "Мәзір",
@@ -21,7 +23,7 @@ window.I18N = {
 
     "title.education": "Диас Сулубеков — Білім",
     "meta.education": "Диас Сулубековтың білімі мен пәндері, ҚБТУ студенты.",
-    "edu.h2": "Білім",
+    "edu.h1": "Білім",
     "edu.uni.h3": "Қазақ-Британ техникалық университеті (ҚБТУ)",
     "edu.uni.p": "2024 жылдан бастап Алматы қаласындағы ҚБТУ-дің Ақпараттық технологиялар және инженерия мектебінде «Ақпараттық жүйелер» мамандығында оқимын. Қазір 3-курста оқимын.",
     "edu.school.h3": "№ 40 орта мектеп, Боралдай",
@@ -43,7 +45,7 @@ window.I18N = {
 
     "title.activities": "Диас Сулубеков — Белсенділік және жобалар",
     "meta.activities": "Диас Сулубековтың робототехникасы мен оқу жобалары.",
-    "act.h2": "Белсенділік",
+    "act.h1": "Белсенділік",
     "act.hobby.h3": "Робототехника",
     "act.hobby.p": "Менің хоббім — робототехника: сабақтан тыс уақытта роботтарды құрастырамын және бағдарламалаймын.",
     "act.ach.h3": "Жетістіктер",
@@ -60,7 +62,7 @@ window.I18N = {
 
     "title.contact": "Диас Сулубеков — Байланыс",
     "meta.contact": "Диас Сулубековпен байланысу жолдары: оқу поштасы және GitHub.",
-    "cont.h2": "Байланыс",
+    "cont.h1": "Байланыс",
     "cont.email.h3": "Оқу поштасы",
     "cont.gh.h3": "GitHub",
     "cont.gh.link": "Менің GitHub профилім",
@@ -68,7 +70,7 @@ window.I18N = {
     "form.name": "Аты",
     "form.message": "Хабарлама",
     "form.send": "Жіберу",
-    "form.note": "Форма сіздің пошта бағдарламаңызды ашады. Сайттан деректер жіберілмейді.",
+    "form.note": "Форма сіздің пошта бағдарламаңызды ашады. Сайттан деректер жіберілмейді. Ештеңе ашылмаса, d_sulubekov@kbtu.kz поштасына жазыңыз.",
     "err.name": "Атыңызды енгізіңіз.",
     "err.message": "Хабарламаны енгізіңіз.",
     "priv.h2": "Құпиялық",
@@ -84,6 +86,8 @@ window.I18N = {
   },
 
   ru: {
+    "nav.label": "Главное меню",
+    "newtab": "(откроется в новой вкладке)",
     "skip": "Перейти к основному содержанию",
     "lang.group": "Язык сайта",
     "nav.menu": "Меню",
@@ -104,7 +108,7 @@ window.I18N = {
 
     "title.education": "Диас Сулубеков — Учёба",
     "meta.education": "Учёба и предметы Диаса Сулубекова, студента КБТУ.",
-    "edu.h2": "Образование",
+    "edu.h1": "Образование",
     "edu.uni.h3": "Казахстанско-Британский технический университет (КБТУ)",
     "edu.uni.p": "С 2024 года учусь по специальности «Информационные системы» в Школе информационных технологий и инженерии КБТУ в Алматы. Сейчас на 3 курсе.",
     "edu.school.h3": "Средняя школа № 40, Боралдай",
@@ -126,7 +130,7 @@ window.I18N = {
 
     "title.activities": "Диас Сулубеков — Увлечения и проекты",
     "meta.activities": "Робототехника и учебные проекты Диаса Сулубекова.",
-    "act.h2": "Увлечения",
+    "act.h1": "Увлечения",
     "act.hobby.h3": "Робототехника",
     "act.hobby.p": "Моё хобби — робототехника: во внеучебное время собираю и программирую роботов.",
     "act.ach.h3": "Достижения",
@@ -143,7 +147,7 @@ window.I18N = {
 
     "title.contact": "Диас Сулубеков — Контакты",
     "meta.contact": "Как связаться с Диасом Сулубековым: учебная почта и GitHub.",
-    "cont.h2": "Контакты",
+    "cont.h1": "Контакты",
     "cont.email.h3": "Учебная почта",
     "cont.gh.h3": "GitHub",
     "cont.gh.link": "Мой профиль на GitHub",
@@ -151,7 +155,7 @@ window.I18N = {
     "form.name": "Имя",
     "form.message": "Сообщение",
     "form.send": "Отправить",
-    "form.note": "Форма открывает вашу почтовую программу. С сайта данные не отправляются.",
+    "form.note": "Форма открывает вашу почтовую программу. С сайта данные не отправляются. Если ничего не открылось, напишите на d_sulubekov@kbtu.kz.",
     "err.name": "Пожалуйста, введите имя.",
     "err.message": "Пожалуйста, введите сообщение.",
     "priv.h2": "Конфиденциальность",
@@ -167,6 +171,8 @@ window.I18N = {
   },
 
   en: {
+    "nav.label": "Main navigation",
+    "newtab": "(opens in a new tab)",
     "skip": "Skip to main content",
     "lang.group": "Site language",
     "nav.menu": "Menu",
@@ -187,7 +193,7 @@ window.I18N = {
 
     "title.education": "Dias Sulubekov — Education",
     "meta.education": "Education and subjects of Dias Sulubekov, Information Systems student at KBTU.",
-    "edu.h2": "Education",
+    "edu.h1": "Education",
     "edu.uni.h3": "Kazakh-British Technical University (KBTU)",
     "edu.uni.p": "Since 2024 I have been studying Information Systems at the School of Information Technology and Engineering of KBTU in Almaty. I am a 3rd year student.",
     "edu.school.h3": "Secondary School No. 40, Boraldai",
@@ -209,7 +215,7 @@ window.I18N = {
 
     "title.activities": "Dias Sulubekov — Activities and Projects",
     "meta.activities": "Robotics activities and study projects of Dias Sulubekov.",
-    "act.h2": "Activities",
+    "act.h1": "Activities",
     "act.hobby.h3": "Robotics",
     "act.hobby.p": "My hobby is robotics: in my extracurricular time I build and program robots.",
     "act.ach.h3": "Achievements",
@@ -226,7 +232,7 @@ window.I18N = {
 
     "title.contact": "Dias Sulubekov — Contact",
     "meta.contact": "How to contact Dias Sulubekov: study email and GitHub.",
-    "cont.h2": "Contact",
+    "cont.h1": "Contact",
     "cont.email.h3": "Study email",
     "cont.gh.h3": "GitHub",
     "cont.gh.link": "My GitHub profile",
@@ -234,7 +240,7 @@ window.I18N = {
     "form.name": "Name",
     "form.message": "Message",
     "form.send": "Send message",
-    "form.note": "The form opens your email application. No data is sent from this website.",
+    "form.note": "The form opens your email application. No data is sent from this website. If nothing opens, write to d_sulubekov@kbtu.kz.",
     "err.name": "Please enter your name.",
     "err.message": "Please enter a message.",
     "priv.h2": "Privacy",

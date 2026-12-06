@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" id="meta-description" content="Robotics activities and study projects of Dias Sulubekov.">
-  <title>Dias Sulubekov — Hobbies and Projects</title>
+  <title>Dias Sulubekov — Activities and Projects</title>
   <link rel="icon" href="img/monogram.svg" type="image/svg+xml">
   <link rel="stylesheet" href="css/style.css">
 </head>
@@ -14,20 +14,20 @@
   <header class="site-header">
     <div class="header-inner">
       <a class="brand" href="index.html">
-        <img src="img/monogram.svg" width="36" height="36" alt="DS monogram of Dias Sulubekov">
+        <img src="img/monogram.svg" width="36" height="36" alt="DS monogram">
         <span data-i18n="intro.h1">Dias Sulubekov</span>
       </a>
 
       <div class="header-actions">
         <div class="lang-switch" role="group" aria-label="Site language" data-i18n-attr="aria-label" data-i18n="lang.group">
-          <button type="button" data-lang="kk" data-testid="lang-kk" aria-pressed="false">KK</button>
-          <button type="button" data-lang="ru" data-testid="lang-ru" aria-pressed="false">RU</button>
-          <button type="button" data-lang="en" data-testid="lang-en" aria-pressed="true">EN</button>
+          <button type="button" data-lang="kk" data-testid="lang-kk" lang="kk" aria-label="Қазақша" aria-pressed="false">KK</button>
+          <button type="button" data-lang="ru" data-testid="lang-ru" lang="ru" aria-label="Русский" aria-pressed="false">RU</button>
+          <button type="button" data-lang="en" data-testid="lang-en" lang="en" aria-label="English" aria-pressed="true">EN</button>
         </div>
         <button type="button" class="menu-btn" data-testid="menu" aria-expanded="false" aria-controls="site-nav" data-i18n="nav.menu">Menu</button>
       </div>
 
-      <nav class="site-nav" id="site-nav" aria-label="Main navigation">
+      <nav class="site-nav" id="site-nav" aria-label="Main navigation" data-i18n-attr="aria-label" data-i18n="nav.label">
         <ul>
           <li><a href="index.html" data-i18n="nav.home">Home</a></li>
           <li><a href="education.html" data-i18n="nav.education">Education</a></li>
@@ -40,14 +40,14 @@
 
   <main id="main" class="layout">
     <section class="card" data-section="activities">
-      <h1 class="page-title" data-i18n="act.h2">Activities</h1>
+      <h1 class="page-title" data-i18n="act.h1">Activities</h1>
       <ul class="plain-list">
         <li>
-          <h3 data-i18n="act.hobby.h3">Robotics</h3>
+          <h2 class="item-title" data-i18n="act.hobby.h3">Robotics</h2>
           <p data-i18n="act.hobby.p">My hobby is robotics: in my extracurricular time I build and program robots.</p>
         </li>
         <li>
-          <h3 data-i18n="act.ach.h3">Achievements</h3>
+          <h2 class="item-title" data-i18n="act.ach.h3">Achievements</h2>
           <p data-i18n="act.ach.p">I took part in school olympiads in robotics and informatics.</p>
         </li>
       </ul>
@@ -58,12 +58,12 @@
       <article class="project">
         <h3 data-i18n="proj.1.h3">Smart Campus Room Availability Checker</h3>
         <p data-i18n="proj.1.d">A course project built with React and TypeScript, with automated tests.</p>
-        <a href="https://github.com/bizben-birge/ai-driven-software-engineering" target="_blank" rel="noopener noreferrer" data-i18n="proj.1.link">Open on GitHub</a>
+        <a href="https://github.com/bizben-birge/ai-driven-software-engineering" target="_blank" rel="noopener noreferrer" data-i18n="proj.1.link">Open on GitHub <span class="visually-hidden" data-i18n="newtab">(opens in a new tab)</span></a>
       </article>
       <article class="project">
         <h3 data-i18n="proj.2.h3">This personal website</h3>
         <p data-i18n="proj.2.d">A multilingual personal website built with plain HTML, CSS and JavaScript.</p>
-        <a href="https://github.com/bizben-birge/tsis01-24B032038" target="_blank" rel="noopener noreferrer" data-i18n="proj.2.link">Open on GitHub</a>
+        <a href="https://github.com/bizben-birge/tsis01-24B032038" target="_blank" rel="noopener noreferrer" data-i18n="proj.2.link">Open on GitHub <span class="visually-hidden" data-i18n="newtab">(opens in a new tab)</span></a>
       </article>
       <article class="project">
         <h3 data-i18n="proj.3.h3">Unity 3D delivery parkour game</h3>
@@ -73,7 +73,7 @@
   </main>
 
   <footer class="site-footer">
-    <p>© 2026 Dias Sulubekov — <a href="contact.html" data-i18n="nav.contact">Contact</a></p>
+    <p>© 2026 <span data-i18n="intro.h1">Dias Sulubekov</span> — <a href="contact.html" data-i18n="nav.contact">Contact</a></p>
   </footer>
 
   <script src="js/i18n.js"></script>

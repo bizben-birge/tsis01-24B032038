@@ -21,6 +21,7 @@ async def main():
                     if await btn.count()==0: r[code]="no button"; continue
                     await btn.first.click()
                     r[code] = await pg.evaluate("document.documentElement.lang")
+                    await pg.wait_for_timeout(700)  # let the fade-in finish before screenshots
                     if OUT and vw[0]==375 and name=="index.html":
                         await pg.screenshot(path=f"{OUT}/m_{code}.png", full_page=True)
                     if OUT and vw[0]==1280:

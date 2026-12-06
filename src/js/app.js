@@ -90,6 +90,14 @@
       var isOpen = nav.classList.toggle("open");
       menuButton.setAttribute("aria-expanded", isOpen ? "true" : "false");
     });
+    // Escape closes the open menu and returns focus to the button
+    document.addEventListener("keydown", function (event) {
+      if (event.key === "Escape" && nav.classList.contains("open")) {
+        nav.classList.remove("open");
+        menuButton.setAttribute("aria-expanded", "false");
+        menuButton.focus();
+      }
+    });
   }
 
   // Contact form: validate empty fields, then open a mailto link
@@ -103,12 +111,17 @@
       var nameError = document.getElementById("error-name");
       var messageError = document.getElementById("error-message");
 
-      var valid = true;
+      var nameField = document.getElementById("field-name");
+      var messageField = document.getElementById("field-message");
+
+      // show or hide each error and mark the field for screen readers
       nameError.hidden = !!name;
-      if (!name) { valid = false; }
+      nameField.setAttribute("aria-invalid", name ? "false" : "true");
       messageError.hidden = !!message;
-      if (!message) { valid = false; }
-      if (!valid) { return; }
+      messageField.setAttribute("aria-invalid", message ? "false" : "true");
+
+      if (!name) { nameField.focus(); return; }
+      if (!message) { messageField.focus(); return; }
 
       var subject = t("form.legend") + " — " + name;
       window.location.href =

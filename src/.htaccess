@@ -1,13 +1,23 @@
 # Show 404.html for any address that does not exist, including deep paths
 ErrorDocument 404 /404.html
 
-# Send all http traffic to the secure https version of the site
+# Send all http traffic to https (InfinityFree guide: also check proxy headers to avoid a redirect loop)
 RewriteEngine On
-RewriteCond %{HTTPS} !=on
-RewriteRule ^(.*)$ https://%{HTTP_HOST}/$1 [R=301,L]
+RewriteCond %{HTTP:X-Forwarded-Proto} !https
+RewriteCond %{HTTPS} off
+RewriteCond %{HTTP:CF-Visitor} !{"scheme":"https"}
+RewriteRule (.*) https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
 
 # Serve all pages as UTF-8 so Kazakh and Russian text displays correctly
 AddDefaultCharset UTF-8
 
 # Do not show a file list when a folder is opened without an index file
 Options -Indexes
+
+# Basic security headers (no HSTS yet: added only after SSL works for some time)
+<IfModule mod_headers.c>
+  Header set X-Content-Type-Options "nosniff"
+  Header set Referrer-Policy "strict-origin-when-cross-origin"
+  Header set X-Frame-Options "DENY"
+  Header set Content-Security-Policy "default-src 'self'; object-src 'none'; base-uri 'self'; frame-ancestors 'none'"
+</IfModule>
