@@ -121,7 +121,10 @@ def main():
             for attr in ("href", "src"):
                 url = a.get(attr)
                 if url and is_local(url):
-                    target = (f.parent / url.split("#")[0].split("?")[0]).resolve()
+                    path = url.split("#")[0].split("?")[0]
+                    # "/css/style.css" is relative to the site root (htdocs), not to the page
+                    base = site if path.startswith("/") else f.parent
+                    target = (base / path.lstrip("/")).resolve()
                     if not target.exists():
                         problems.append(f.name + ": broken link " + url)
     for f in sorted(site.rglob("*")):
