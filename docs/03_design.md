@@ -69,7 +69,7 @@ The HTML default text is English, so a visitor without JavaScript still sees Eng
 | --- | --- | --- | --- |
 | D-01 | Plain static HTML/CSS/JS, no React and no build step | InfinityFree serves files from htdocs directly; easy to read and explain every line; fast | Header and footer markup is repeated on 4 pages; I must change it in 4 places |
 | D-02 | Translations in one JS dictionary, one HTML file per page (not separate /kk /ru /en folders) | One structure for all languages; switching keeps the same page; easy to check that all keys exist | Without JavaScript only English shows; search engines index mainly English |
-| D-03 | Contact form uses mailto, not PHP mail | Free InfinityFree accounts limit PHP mail; no personal data stays on the server; nothing to secure on the server side | Visitor needs a mail app; I cannot see messages that were not sent |
+| D-03 | Contact form uses mailto, not PHP mail | No server code that handles personal data; nothing to secure or store on the server; mail sent from free hosting often lands in spam | Visitor needs a mail app; I cannot see messages that were not sent |
 | D-04 | No login (has_auth = false) | No private content is needed; a login without a real threat model gives no credit and adds risk | I cannot show private photos (I do not want to anyway) |
 | D-05 | System fonts and own inline SVG, no CDN | No licenses to track, no http assets, faster on mobile | Look is a bit simpler than with web fonts or icon packs |
 

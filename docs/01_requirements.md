@@ -31,7 +31,7 @@ In scope:
 
 - Free tools only: Bolt free tokens, InfinityFree free hosting, GitHub free. No paid host, domain or subscription.
 - Deadline: 6 December 2026, 23:59 (UTC+5). I had about one day for the whole work.
-- InfinityFree free hosting does not let PHP send mail reliably, so the form cannot send mail from the server.
+- I do not want server code that stores or sends personal data, so the form does not send mail from the server.
 - Markers for the automated grader: `data-testid` on language buttons and menu, `data-section` on content blocks, `html lang` must change.
 - Individual work. Only true information about me.
 

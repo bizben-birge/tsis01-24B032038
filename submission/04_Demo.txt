@@ -1,4 +1,10 @@
-URL: https://
+URL: https://dias-sulubekov.infinityfree.io
 Commit: v1.0
-Test credentials: see submission form / not required
+Test credentials: not required (the site has no login)
 Known limitations:
+- InfinityFree runs a JavaScript browser check on the first visit (the address gets "?i=1"). Real browsers pass it automatically; tools without JavaScript (curl) get no page.
+- Without JavaScript the site shows English only and the mobile menu cannot open.
+- The contact form opens the visitor's mail app (mailto). If no mail app is set up, use the email shown on the page: d_sulubekov@kbtu.kz.
+- English text can flash for a moment before the saved language is applied.
+- The Bolt project (https://bolt.new/~/sb1-ctfwofxa) has the versions up to the refactoring round; the fixes after the AI review were made in the GitHub repository.
+- Free hosting: no uptime guarantee; HSTS is not enabled yet.

@@ -2,7 +2,7 @@
   "student_id": "24B032038",
   "full_name": "Sulubekov Dias",
   "group": "Thu, 14 - 17",
-  "site_url": "https://",
+  "site_url": "https://dias-sulubekov.infinityfree.io",
   "repo_url": "https://github.com/bizben-birge/tsis01-24B032038",
   "release_tag": "v1.0",
   "vibe_platform": "Bolt.new",
@@ -13,5 +13,12 @@
     "en"
   ],
   "has_auth": false,
-  "known_limitations": []
+  "known_limitations": [
+    "InfinityFree runs a JavaScript browser check on the first visit; tools without JavaScript (for example curl) get no page, a real browser works.",
+    "Without JavaScript the site shows English only and the mobile menu cannot open.",
+    "The contact form opens the visitor's mail app (mailto); if no mail app is set up, the visitor must copy the email address shown on the page.",
+    "English text can flash for a moment before the saved language is applied.",
+    "The Bolt project contains the versions up to the refactoring round; later fixes after the AI review were made directly in this repository.",
+    "Free hosting: no uptime guarantee, HSTS not enabled yet."
+  ]
 }

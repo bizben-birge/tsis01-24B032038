@@ -1,10 +1,76 @@
 # Testing, security and quality
 
-## Automated checks
+All results below are real. Test cases with results are in `tests.csv` (19 tests). Every acceptance criterion AC-01 to AC-10 has at least one test.
 
-## Manual user testing
+## Traceability (AC to test)
 
-## Defects and corrections
+| Acceptance criterion | Test(s) | Result |
+| --- | --- | --- |
+| AC-01 RU switch | T-01 | pass |
+| AC-02 KK switch on every main page | T-02, T-15 | pass |
+| AC-03 language stays on next page | T-03 | pass |
+| AC-04 education content | T-04 | pass |
+| AC-05 subject descriptions | T-05 | pass (failed on Bolt v1, fixed) |
+| AC-06 activities content | T-06 | pass (false claim removed) |
+| AC-07 project links | T-07 | pass |
+| AC-08 contact without private data | T-09 | pass |
+| AC-09 375 px and menu | T-10, T-11 | pass |
+| AC-10 form errors in current language | T-08 | pass |
 
-## HTTPS, input validation, secrets, authentication, failure handling, backup
+## Test types
 
+| Type | What | Tool | Where |
+| --- | --- | --- | --- |
+| Automated static | markers, sections, meta, alt, i18n keys, links, http assets, rel | tools/check_site.py | src/ |
+| Automated browser | 5 pages x 3 languages at 375 and 1280 px, html lang, horizontal scroll, menu, language persistence, form errors, console errors | tools/browser_check.py (Playwright + Chrome) | local copy of src/ |
+| Deployed checks | status codes, markers on hosted pages, language switch, persistence, form, 404 on deep path, http to https, headers, 375 px emulation | Chrome on Windows (JavaScript checks in the page), Claude desktop built-in browser with mobile emulation 375x812 | https://dias-sulubekov.infinityfree.io |
+| Manual | reading all texts in 3 languages, keyboard use, manual test with another person on a real phone | me + one classmate | hosted site |
+
+Commands:
+
+```
+python tools/check_site.py src
+cd src && python -m http.server 8765    # then:
+python tools/browser_check.py http://localhost:8765/ shots
+```
+
+## Required test areas
+
+| Area | How it was tested | Result |
+| --- | --- | --- |
+| Navigation | menu links on every page, aria-current, one-click access (T-15, T-11) | pass |
+| Language switching | T-01, T-02, T-03 | pass |
+| Responsive layout | 375 and 1280 px, no horizontal scroll on all pages (T-10, T-11) | pass |
+| Forms | empty fields, Kazakh errors, focus, aria-invalid, maxlength (T-08, T-09) | pass |
+| Links | local links and external links (T-07, T-14) | pass |
+| Accessibility | alt, labels, focus visible, heading order, skip link, Escape on menu, aria on errors (T-11, review R-03, R-04, R-08, R-09) | pass after fixes |
+| Browser compatibility | Chrome (Windows), Chromium (Playwright, Linux), Android-emulated Chrome 375 px, friend's real phone (T-19) | pass (see T-19) |
+| Deployment | hosted pages 200, HTTPS, 404, headers (T-12, T-15 to T-17) | pass |
+| Error handling | deep wrong URL shows 404 page; form does not submit with empty fields; "If nothing opens, write to ..." note | pass |
+| Performance | 13 files, 51 KB total, no external requests (T-18) | pass |
+
+## Security checks
+
+- HTTPS: http redirects to https (T-16); every URL and asset in the code is https or relative (T-14).
+- Secrets: no passwords, tokens or hosting logins in the repository. I searched the history: `git log -p | grep -i -E "password|token|secret"` shows only words in documentation, no values.
+- Private data: no phone, address, grades or photos (T-09, content classification in 02_content_privacy.md).
+- Input handling: the form never inserts user text into the page (no innerHTML); mailto parts use encodeURIComponent; maxlength 100 / 1500.
+- Headers: X-Content-Type-Options, X-Frame-Options, Referrer-Policy, Content-Security-Policy (T-17). HSTS is not added yet on purpose.
+- External links: target="_blank" with rel="noopener noreferrer".
+
+## Defects found and fixed
+
+| ID | Found by | Defect | Fix |
+| --- | --- | --- | --- |
+| DF-01 | my reading | False claim "build small web and game projects" | exchange 4 |
+| DF-02 | my reading | Kazakh surname in two spellings, 2 grammar errors | exchange 4 |
+| DF-03 | AC-05 check | 2 subjects without description | exchange 4 |
+| DF-04 | browser test | footer not at the bottom on short pages | exchange 4 |
+| DF-05 | my review of Bolt files | leftover Vite template files, relative links in 404 page | exchange 5 |
+| DF-06 | check_site.py | checker reported root-relative links as broken (bug in my tool) | fixed the checker |
+| DF-07 | AI review | form errors not announced, weak focus, 404 marker, headings, .htaccess | review commit, see 05_ai_review.md |
+| DF-08 | check_site.py | empty alt suggested by AI broke the "alt text" rule | short alt "DS monogram" |
+
+## Manual test with another person
+
+(filled in after the test, see below)

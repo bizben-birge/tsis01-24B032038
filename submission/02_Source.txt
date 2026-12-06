@@ -1,2 +1,4 @@
-Repository: https://github.com/
-Vibe platform project: https://
+Repository: https://github.com/bizben-birge/tsis01-24B032038
+Release tag: v1.0
+Vibe platform: Bolt.new
+Vibe platform project: https://bolt.new/~/sb1-ctfwofxa
