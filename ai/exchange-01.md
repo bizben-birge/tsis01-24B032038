@@ -33,7 +33,7 @@ tsis01-template 1.zip
 
 ## Complete response
 
-The answer was in Russian. The text is copied as it is.
+The answer was in Russian. The text is copied as it is (only the bold markdown marks are removed).
 
 ```
 Dizzy, прочитал оба PDF и шаблон. Объём большой, срок сегодня до 23:59 (UTC+5).
