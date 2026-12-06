@@ -1,12 +1,12 @@
 {
-  "student_id": "",
-  "full_name": "",
-  "group": "",
+  "student_id": "24B032038",
+  "full_name": "Sulubekov Dias",
+  "group": "Thu, 14 - 17",
   "site_url": "https://",
-  "repo_url": "https://github.com/",
+  "repo_url": "https://github.com/bizben-birge/tsis01-24B032038",
   "release_tag": "v1.0",
-  "vibe_platform": "",
-  "vibe_project_url": "",
+  "vibe_platform": "Bolt.new",
+  "vibe_project_url": "https://bolt.new/~/sb1-ctfwofxa",
   "languages": [
     "kk",
     "ru",
