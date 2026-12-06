@@ -36,7 +36,7 @@ There are no photographs, certificates or third-party images on the site.
 | Study email d_sulubekov@kbtu.kz | Public | Contact method for study and work |
 | GitHub account bizben-birge | Public | Evidence of skills |
 | Hobby, olympiads, plans | Public | Required content, true |
-| Student ID 24B032038 | Omitted on the site | Private identifier; it is only in the repository files for grading |
+| Student ID 24B032038 | Not shown as text on the site; it appears only inside the GitHub repository link (tsis01-24B032038) | The course requires this repository name. A student ID alone gives no access to anything, so I accept it in the link (review R-01) |
 | Phone number | Omitted | Private |
 | Home address | Omitted | Private |
 | Grades, GPA, documents | Omitted | Course rule and privacy |

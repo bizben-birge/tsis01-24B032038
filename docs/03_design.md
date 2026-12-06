@@ -14,7 +14,7 @@ Pages and content blocks:
 | Education | education.html | education, subjects |
 | Activities | activities.html | activities, projects |
 | Contact | contact.html | contact, privacy |
-| Not found | 404.html | (none) |
+| Not found | 404.html | (none, no grader markers) |
 
 ## UML diagrams
 
@@ -34,7 +34,7 @@ src/
   css/style.css      (all styles, mobile first)
   js/i18n.js         (all texts in kk, ru, en)
   js/app.js          (language switch, menu, form)
-  img/               (monogram SVG, favicon)
+  img/monogram.svg   (monogram, also used as favicon)
 ```
 
 Every page has the same frame: header (logo, navigation, language buttons, menu button for mobile), main with section cards, footer. Content is kept separate from presentation: HTML has only structure and `data-i18n` keys, texts are in `i18n.js`, look is in `style.css`.
@@ -42,7 +42,8 @@ Every page has the same frame: header (logo, navigation, language buttons, menu 
 ## Navigation
 
 - One navigation bar with 4 links on every page. The current page link has `aria-current="page"`.
-- On screens under 768 px the links hide behind a menu button (`data-testid="menu"`, `aria-expanded`). The language buttons stay visible outside the menu, so a visitor never needs to open the menu to change language.
+- The Escape key closes the open mobile menu and returns focus to the menu button.
+- On screens under 760 px the links hide behind a menu button (`data-testid="menu"`, `aria-expanded`). The language buttons stay visible outside the menu, so a visitor never needs to open the menu to change language.
 - A "skip to content" link for keyboard users.
 - The 404 page has a link back to Home.
 
@@ -50,11 +51,11 @@ Every page has the same frame: header (logo, navigation, language buttons, menu 
 
 1. Each translatable element has `data-i18n="key"`. Page title and meta description have keys too.
 2. On load, `app.js` reads the language in this order: `?lang=` in the URL, then `localStorage.lang`, then English.
-3. `applyTranslations(code)` puts texts from `translations[code]` into the page, sets `document.documentElement.lang` to `kk`, `ru` or `en`, updates the title and meta description, and marks the active button with `aria-pressed="true"`.
+3. `applyLang(code)` puts texts from `window.I18N[code]` into the page, sets `document.documentElement.lang` to `kk`, `ru` or `en`, updates the title and meta description, and marks the active button with `aria-pressed="true"`.
 4. Buttons: `data-testid="lang-kk"`, `lang-ru`, `lang-en`. A click calls `setLang(code)`, which saves the choice to `localStorage`.
 5. The next page reads the same value, so the visitor stays in the same language and on the same structure.
 
-The HTML default text is English, so a visitor without JavaScript still sees a full English page.
+The HTML default text is English, so a visitor without JavaScript still sees English text. Limitation: without JavaScript the mobile menu cannot open (desktop navigation still works). I accepted this, because language switching needs JavaScript anyway (see docs/05_ai_review.md, R-06).
 
 ## Storage
 

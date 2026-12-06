@@ -10,14 +10,14 @@ classDiagram
     data-section blocks
   }
   class I18n {
-    +translations: kk, ru, en
+    +window.I18N: kk, ru, en
     +meta titles and descriptions
     +form error messages
   }
   class App {
     +getLang() string
     +setLang(code)
-    +applyTranslations(code)
+    +applyLang(code)
     +initMenu()
     +initForm()
   }
