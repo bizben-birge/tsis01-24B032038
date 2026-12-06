@@ -2,6 +2,7 @@
   "use strict";
 
   var LANG_KEY = "lang";
+  var CONTACT_EMAIL = "d_sulubekov@kbtu.kz";
   var LANGS = ["kk", "ru", "en"];
   var currentLang = "en";
 
@@ -111,7 +112,7 @@
 
       var subject = t("form.legend") + " — " + name;
       window.location.href =
-        "mailto:d_sulubekov@kbtu.kz" +
+        "mailto:" + CONTACT_EMAIL +
         "?subject=" + encodeURIComponent(subject) +
         "&body=" + encodeURIComponent(message);
     });

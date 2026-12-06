@@ -1,0 +1,13 @@
+# Show 404.html for any address that does not exist, including deep paths
+ErrorDocument 404 /404.html
+
+# Send all http traffic to the secure https version of the site
+RewriteEngine On
+RewriteCond %{HTTPS} !=on
+RewriteRule ^(.*)$ https://%{HTTP_HOST}/$1 [R=301,L]
+
+# Serve all pages as UTF-8 so Kazakh and Russian text displays correctly
+AddDefaultCharset UTF-8
+
+# Do not show a file list when a folder is opened without an index file
+Options -Indexes
