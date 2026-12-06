@@ -28,7 +28,7 @@ How I deployed:
 2. Made a ZIP of the content of src/ (including .htaccess) and used "Upload & Unzip" in the InfinityFree File Manager into htdocs. FTP was not used because of a hosting incident (below).
 3. Checked that htdocs has exactly 9 items: 5 HTML files, .htaccess, css/, js/, img/ (10 files in total).
 4. Ran the deployed checks below.
-5. After the manual test (DF-09) I uploaded a second ZIP with the copy button at about 15:25 with "Upload & Unzip" (files replaced). 6. A last check of all texts found small Kazakh and Russian wording errors (for example "студенты" instead of "студенті", "ауылындағы" instead of "кентіндегі"). I fixed them and uploaded a third ZIP. Then I compared SHA-256 hashes of all 10 hosted files with src/ in the repository: all 10 are the same.
+5. After the manual test (DF-09) I uploaded a second ZIP with the copy button at about 15:25 with "Upload & Unzip" (files replaced). 6. A last check of all texts found small Kazakh and Russian wording errors (for example "студенты" instead of "студенті", "ауылындағы" instead of "кентіндегі"). I fixed them and uploaded a third ZIP. Then I compared SHA-256 hashes of the 9 hosted files that can be downloaded with src/ in the repository: all 9 are the same. The 10th file, .htaccess, is not served to browsers (correct), so I checked it by size in the File Manager (978 B, same as in src/).
 
 ## Screenshots
 
@@ -59,7 +59,7 @@ In docs/screenshots/:
 | Headers: X-Content-Type-Options, X-Frame-Options, Referrer-Policy, Content-Security-Policy, UTF-8 | pass |
 | Project links open public GitHub repositories over HTTPS | pass |
 | Copy email button works on the hosted site after the second upload | pass |
-| Hosted files equal src/ (SHA-256 of 10 files) | pass |
+| Hosted files equal src/ (SHA-256 of 9 files, .htaccess by size) | pass |
 
 Details: docs/tests.csv (T-01 to T-20).
 
