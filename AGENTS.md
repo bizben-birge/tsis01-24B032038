@@ -21,7 +21,7 @@ cd src && python -m http.server 8000      # open http://localhost:8000
 
 # automated checks used in this project (see docs/04_testing.md)
 python tools/check_site.py src            # markers, keys, alt text, links, http assets
-node tools/check_i18n.mjs                 # every key exists in kk, ru, en
+python tools/browser_check.py http://localhost:8000/   # real browser: lang buttons, html lang, 375 px, menu, form (needs Playwright)
 ```
 
 Deploy: upload the content of `src/` (including `.htaccess`) to `htdocs` with the InfinityFree File Manager or FTP, then open the HTTPS URL and run the deployed checks in `docs/tests.csv`.
